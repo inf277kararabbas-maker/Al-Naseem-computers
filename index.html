@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Contact - Al Naseem Computer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Al Naseem Computer</div>
+    <button id="menu-btn">Menu</button>
+    <nav id="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>About Us</h1>
+      <p>Al Naseem Computer provides reliable computers, parts, and technical support.</p>
+      <img src="images/about.jpg" alt="Computer Repair Desk">
+    </section>
+
+    <section>
+      <h2>Mission</h2>
+      <p>Deliver genuine tech products and fast maintenance at fair prices.</p>
+      <ul>
+        <li>Quality Products</li>
+        <li>Fast Repair</li>
+        <li>Customer Support</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h1>Contact Us</h1>
+      <p>Address: Main Street, Hillah, Iraq</p>
+      <p>Phone: +964 770 000 0000</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Al Naseem Computer</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
